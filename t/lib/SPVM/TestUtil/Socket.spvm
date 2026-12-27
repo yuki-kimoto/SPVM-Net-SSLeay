@@ -103,7 +103,7 @@ class TestUtil::Socket extends IO::Socket::IP  {
     
   }
   
-  method accept : TestUtil::Socket ($peer_ref : Sys::Socket::Sockaddr[] = undef) {
+  method accept : TestUtil::Socket ($context : Go::Context, $peer_ref : Sys::Socket::Sockaddr[] = undef) {
     
     my $client_socket = (TestUtil::Socket)$self->SUPER::accept($peer_ref);
     
@@ -159,7 +159,7 @@ class TestUtil::Socket extends IO::Socket::IP  {
     $self->{ssl} = $ssl;
   }
   
-  method read : int ($buffer : mutable string, $length : int = -1, $offset : int = 0) {
+  method read : int ($context : Go::Context, $buffer : mutable string, $length : int = -1, $offset : int = 0) {
     
     my $ssl = $self->{ssl};
     my $fd = $self->{FD};
@@ -196,7 +196,7 @@ class TestUtil::Socket extends IO::Socket::IP  {
     return $read_length;
   }
   
-  method write : int ($buffer : string, $length : int = -1, $offset : int = 0) {
+  method write : int ($context : Go::Context, $buffer : string, $length : int = -1, $offset : int = 0) {
     
     my $ssl = $self->{ssl};
     

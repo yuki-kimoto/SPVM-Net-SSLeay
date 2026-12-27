@@ -152,7 +152,6 @@ WriteMakefile(
     'SPVM::Mozilla::CA' => '0.003',
     'SPVM::IO' => '0.249',
     'SPVM::FindBin' => '0.035',
-    'SPVM::Go' => '0.030',
   }
 );
 
