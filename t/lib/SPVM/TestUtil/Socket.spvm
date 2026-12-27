@@ -78,9 +78,9 @@ class TestUtil::Socket extends IO::Socket::IP  {
       eval { $ssl->connect; }
       
       if ($@) {
-        my $again_read = eval_error_id isa_error Net::SSLeay::Error::SSL_ERROR_WANT_READ;
+        my $again_read = $@ isa  Net::SSLeay::Error::SSL_ERROR_WANT_READ;
         
-        my $again_write = eval_error_id isa_error Net::SSLeay::Error::SSL_ERROR_WANT_WRITE;
+        my $again_write = $@ isa  Net::SSLeay::Error::SSL_ERROR_WANT_WRITE;
         
         if ($again_read) {
           Go->gosched_io_read_sec($fd, $timeout);
@@ -135,9 +135,9 @@ class TestUtil::Socket extends IO::Socket::IP  {
       eval { $ssl->accept; }
       
       if ($@) {
-        my $again_read = eval_error_id isa_error Net::SSLeay::Error::SSL_ERROR_WANT_READ;
+        my $again_read = $@ isa  Net::SSLeay::Error::SSL_ERROR_WANT_READ;
         
-        my $again_write = eval_error_id isa_error Net::SSLeay::Error::SSL_ERROR_WANT_WRITE;
+        my $again_write = $@ isa  Net::SSLeay::Error::SSL_ERROR_WANT_WRITE;
         
         if ($again_read) {
           Go->gosched_io_read_sec($fd, $timeout);
@@ -171,8 +171,8 @@ class TestUtil::Socket extends IO::Socket::IP  {
       
       if ($@) {
         # Check if the error is a retry request
-        my $again_read = eval_error_id isa_error Net::SSLeay::Error::SSL_ERROR_WANT_READ;
-        my $again_write = eval_error_id isa_error Net::SSLeay::Error::SSL_ERROR_WANT_WRITE;
+        my $again_read = $@ isa  Net::SSLeay::Error::SSL_ERROR_WANT_READ;
+        my $again_write = $@ isa  Net::SSLeay::Error::SSL_ERROR_WANT_WRITE;
         
         if ($again_read) {
           Go->gosched_io_read_sec($fd, $timeout);
@@ -210,9 +210,9 @@ class TestUtil::Socket extends IO::Socket::IP  {
       eval { $write_length = $ssl->write($buffer, $length, $offset); }
       
       if ($@) {
-        my $again_read = eval_error_id isa_error Net::SSLeay::Error::SSL_ERROR_WANT_READ;
+        my $again_read = $@ isa  Net::SSLeay::Error::SSL_ERROR_WANT_READ;
         
-        my $again_write = eval_error_id isa_error Net::SSLeay::Error::SSL_ERROR_WANT_WRITE;
+        my $again_write = $@ isa  Net::SSLeay::Error::SSL_ERROR_WANT_WRITE;
         
         if ($again_read) {
           Go->gosched_io_read_sec($fd, $timeout);
@@ -248,9 +248,9 @@ class TestUtil::Socket extends IO::Socket::IP  {
       eval { $status = $ssl->shutdown; }
       
       if ($@) {
-        my $again_read = eval_error_id isa_error Net::SSLeay::Error::SSL_ERROR_WANT_READ;
+        my $again_read = $@ isa  Net::SSLeay::Error::SSL_ERROR_WANT_READ;
         
-        my $again_write = eval_error_id isa_error Net::SSLeay::Error::SSL_ERROR_WANT_WRITE;
+        my $again_write = $@ isa  Net::SSLeay::Error::SSL_ERROR_WANT_WRITE;
         
         if ($again_read) {
           Go->gosched_io_read_sec($fd, $timeout);

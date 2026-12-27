@@ -365,7 +365,7 @@ class TestCase::Net::SSLeay {
         eval { $x509 = Net::SSLeay::PEM->read_bio_X509($bio); }
         
         if ($@) {
-          if (eval_error_id isa_error Net::SSLeay::Error::PEM_R_NO_START_LINE) {
+          if ($@ isa  Net::SSLeay::Error::PEM_R_NO_START_LINE) {
             last;
           }
           else {
@@ -399,7 +399,7 @@ class TestCase::Net::SSLeay {
         eval { $x509_crl = Net::SSLeay::PEM->read_bio_X509_CRL($bio); }
         
         if ($@) {
-          if (eval_error_id isa_error Net::SSLeay::Error::PEM_R_NO_START_LINE) {
+          if ($@ isa  Net::SSLeay::Error::PEM_R_NO_START_LINE) {
             last;
           }
           else {
@@ -476,7 +476,7 @@ class TestCase::Net::SSLeay {
       {
         eval  {Net::SSLeay::OPENSSL_INIT->set_config_filename(undef, undef); }
         
-        if ($@ && eval_error_id isa_error Error::NotSupported) {
+        if ($@ && $@ isa  Error::NotSupported) {
           warn "[Skip]Skip tests for Net::SSLeay::OPENSSL_INIT#set_config_filename method.";
         }
         else {
@@ -487,7 +487,7 @@ class TestCase::Net::SSLeay {
       {
         eval  {Net::SSLeay::OPENSSL_INIT->set_config_file_flags(undef, 0); }
         
-        if ($@ && eval_error_id isa_error Error::NotSupported) {
+        if ($@ && $@ isa  Error::NotSupported) {
           warn "[Skip]Skip tests for Net::SSLeay::OPENSSL_INIT#set_config_file_flags method.";
         }
         else {
@@ -498,7 +498,7 @@ class TestCase::Net::SSLeay {
       {
         eval  {Net::SSLeay::OPENSSL_INIT->set_config_appname(undef, undef); }
         
-        if ($@ && eval_error_id isa_error Error::NotSupported) {
+        if ($@ && $@ isa  Error::NotSupported) {
           warn "[Skip]Skip tests for Net::SSLeay::OPENSSL_INIT#set_config_appname method.";
         }
         else {
