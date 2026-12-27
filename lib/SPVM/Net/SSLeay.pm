@@ -1,6 +1,6 @@
 package SPVM::Net::SSLeay;
 
-our $VERSION = "0.047";
+our $VERSION = "0.048";
 
 1;
 
