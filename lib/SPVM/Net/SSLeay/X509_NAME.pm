@@ -26,7 +26,7 @@ Calls native L<X509_NAME_new|https://docs.openssl.org/master/man3/X509_NAME_new>
 
 Exceptions:
 
-If X509_NAME_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_NAME_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Instance Methods
 
@@ -64,7 +64,7 @@ Exceptions:
 
 The bytes $bytes must be defined. Otherwise an exception is thrown.
 
-If X509_NAME_add_entry_by_NID failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_NAME_add_entry_by_NID failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 delete_entry
 

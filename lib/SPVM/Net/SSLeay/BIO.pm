@@ -26,7 +26,7 @@ Calls L<BIO_new|https://docs.openssl.org/master/man3/BIO_new> function given the
 
 Exceptions:
 
-If BIO_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If BIO_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 new_file
 
@@ -36,7 +36,7 @@ Calls native L<BIO_new_file|https://docs.openssl.org/master/man3/BIO_new_file> f
 
 Exceptions:
 
-If BIO_new_file failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If BIO_new_file failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Instance Methods
 
@@ -54,7 +54,7 @@ The $data must be defined. Otherwise an exception is thrown.
 
 The $dlen must be lower than or equal to the length of the $data. Otherwise an exception is thrown.
 
-If BIO_read failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If BIO_read failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 write
 
@@ -70,7 +70,7 @@ The $data must be defined. Otherwise an exception is thrown.
 
 The $dlen must be lower than or equal to the length of the $data. Otherwise an exception is thrown.
 
-If BIO_write failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If BIO_write failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 DESTROY
 

@@ -36,7 +36,7 @@ The Net::SSLeay::X509_STORE_CTX object $ctx must be defined. Otherwise an except
 
 The X509 object $x must be defined. Otherwise an exception is thrown.
 
-If X509_STORE_CTX_get1_issuer failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_STORE_CTX_get1_issuer failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Instance Methods
 

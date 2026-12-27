@@ -26,7 +26,7 @@ Calls native L<OBJ_txt2nid|https://docs.openssl.org/master/man3/OBJ_txt2nid> fun
 
 Exceptions:
 
-If OBJ_txt2nid failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If OBJ_txt2nid failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 nid2obj
 
@@ -36,7 +36,7 @@ Calls native L<OBJ_nid2obj|https://docs.openssl.org/master/man3/OBJ_nid2obj> fun
 
 Exceptions:
 
-If OBJ_nid2obj failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If OBJ_nid2obj failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 obj2nid
 

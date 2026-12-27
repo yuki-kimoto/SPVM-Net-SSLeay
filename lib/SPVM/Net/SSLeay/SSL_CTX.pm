@@ -74,7 +74,7 @@ And returns the new object.
 
 Exceptions:
 
-If SSL_CTX_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Instance Methods
 
@@ -112,7 +112,7 @@ Calls native L<SSL_CTX_load_verify_locations|https://docs.openssl.org/master/man
 
 Exceptions:
 
-If SSL_CTX_load_verify_locations failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_load_verify_locations failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set_default_verify_paths
 
@@ -122,7 +122,7 @@ Calls native L<SSL_CTX_set_default_verify_paths|https://docs.openssl.org/master/
 
 Exceptions:
 
-If SSL_CTX_set_default_verify_paths failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_set_default_verify_paths failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set_default_verify_paths_windows
 
@@ -156,7 +156,7 @@ Exceptions:
 
 The file $file must be defined. Otherwise an exception is thrown.
 
-If SSL_CTX_use_certificate_file failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_use_certificate_file failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 use_certificate_chain_file
 
@@ -166,7 +166,7 @@ Calls native L<SSL_CTX_use_certificate_chain_file|https://docs.openssl.org/maste
  
 Exceptions:
 
-If SSL_CTX_use_certificate_chain_file failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_use_certificate_chain_file failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 use_PrivateKey_file
 
@@ -180,7 +180,7 @@ Exceptions:
 
 The file $file must be defined. Otherwise an exception is thrown.
 
-If SSL_CTX_use_PrivateKey_file failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_use_PrivateKey_file failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 use_PrivateKey
 
@@ -192,7 +192,7 @@ Exceptions:
 
 The EVP_PKEY object $pkey must be defined. Otherwise an exception is thrown.
 
-If SSL_CTX_use_PrivateKey failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_use_PrivateKey failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set_cipher_list
 
@@ -204,7 +204,7 @@ Exceptions:
 
 The cipher list $str must be defined. Otherwise an exception is thrown.
 
-If SSL_CTX_set_cipher_list failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_set_cipher_list failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set_ciphersuites
 
@@ -216,7 +216,7 @@ Exceptions:
 
 The ciphersuites $str must be defined. Otherwise an exception is thrown.
 
-If SSL_CTX_set_ciphersuites failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_set_ciphersuites failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 get_cert_store
 
@@ -254,7 +254,7 @@ Exceptions:
 
 The protocols $protos must be defined. Otherwise an exception is thrown.
 
-If SSL_CTX_set_alpn_protos failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_set_alpn_protos failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set_alpn_protos_with_protocols
 
@@ -272,7 +272,7 @@ Exceptions:
 
 The group list $list must be defined. Otherwise an exception is thrown.
 
-If set1_groups_list failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If set1_groups_list failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set_post_handshake_auth
 
@@ -288,7 +288,7 @@ Calls native L<SSL_CTX_set_min_proto_version|https://docs.openssl.org/master/man
 
 Exceptions:
 
-If SSL_CTX_set_min_proto_version failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_set_min_proto_version failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set_client_CA_list
 
@@ -314,7 +314,7 @@ Exceptions:
 
 The X509 object $cacert must be defined. Otherwise an exception is thrown.
 
-If add_client_CA failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If add_client_CA failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 use_certificate
 
@@ -326,7 +326,7 @@ Exceptions:
 
 The X509 object $x must be defined. Otherwise an exception is thrown.
 
-If SSL_CTX_use_certificate failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_use_certificate failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 add_extra_chain_cert
 
@@ -338,7 +338,7 @@ Exceptions:
 
 The X509 object $x509 must be defined. Otherwise an exception is thrown.
 
-If SSL_CTX_add_extra_chain_cert failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_CTX_add_extra_chain_cert failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set_verify
 

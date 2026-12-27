@@ -26,7 +26,7 @@ Calls native L<EVP_PKEY_new|https://docs.openssl.org/master/man3/EVP_PKEY_new> f
 
 Exceptions:
 
-If EVP_PKEY_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If EVP_PKEY_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Instance Methods
 

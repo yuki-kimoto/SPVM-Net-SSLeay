@@ -26,7 +26,7 @@ Calls native L<X509_CRL_new|https://docs.openssl.org/master/man3/X509_CRL_new> f
 
 Exceptions:
 
-If X509_CRL_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_CRL_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Instance Methods
 

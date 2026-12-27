@@ -36,7 +36,7 @@ The length of $ppin_ref must be 1. Otherwise an exception is thrown. Otherwise a
 
 $ppin_ref at index 0 must be defined. Otherwise an exception is thrown. Otherwise an exception is thrown.
 
-If d2i_TYPE failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If d2i_TYPE failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 i2d_TYPE
 
@@ -52,7 +52,7 @@ $ppout_ref must be defined. Otherwise an exception is thrown. Otherwise an excep
 
 The length of $ppout_ref must be 1. Otherwise an exception is thrown. Otherwise an exception is thrown.
 
-If i2d_TYPE failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If i2d_TYPE failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 d2i_TYPE_bio
 
@@ -64,7 +64,7 @@ Exceptions:
 
 The BIO object $bp must be defined.
 
-If d2i_TYPE_bio failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If d2i_TYPE_bio failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Class Methods
 

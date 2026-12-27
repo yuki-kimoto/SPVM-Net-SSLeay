@@ -26,7 +26,7 @@ Calls native L<GENERAL_NAME_new|https://docs.openssl.org/master/man3/GENERAL_NAM
 
 Exceptions:
 
-If GENERAL_NAME_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If GENERAL_NAME_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Instance Methods
 

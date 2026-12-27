@@ -26,7 +26,7 @@ Calls native L<PKCS12_new|https://docs.openssl.org/master/man3/PKCS12_new> funct
 
 Exceptions:
 
-If PKCS12_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If PKCS12_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Instance Methods
 
@@ -52,7 +52,7 @@ The 1-length array $cert_ref for output for a certificate must be defined. Other
 
 The 1-length array $cas_ref for output for intermediate certificate must be defined if defined. Otherwise an exception is thrown.
 
-If PKCS12_parse failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If PKCS12_parse failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 DESTROY
 

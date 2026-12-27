@@ -33,7 +33,7 @@ C<method get_int64 : long ();>
 Calls native L<ASN1_INTEGER_get_int64|https://docs.openssl.org/master/man3/ASN1_INTEGER_get_int64> function given an appropriate argument, the pointer value of the instance, and returns the output value of the first argument.
 Exceptions:
 
-If ASN1_INTEGER_get_int64 failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If ASN1_INTEGER_get_int64 failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set_int64
 
@@ -43,7 +43,7 @@ Calls native L<ASN1_INTEGER_set_int64|https://docs.openssl.org/master/man3/ASN1_
 
 Exceptions:
 
-If ASN1_INTEGER_set_int64 failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If ASN1_INTEGER_set_int64 failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 DESTROY
 

@@ -34,7 +34,7 @@ Calls native L<ASN1_ENUMERATED_get_int64|https://docs.openssl.org/master/man3/AS
 
 Exceptions:
 
-If ASN1_ENUMERATED_get_int64 failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If ASN1_ENUMERATED_get_int64 failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set_int64
 
@@ -44,7 +44,7 @@ Calls native L<ASN1_ENUMERATED_set_int64|https://docs.openssl.org/master/man3/AS
 
 Exceptions:
 
-If ASN1_ENUMERATED_set_int64 failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If ASN1_ENUMERATED_set_int64 failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 DESTROY
 

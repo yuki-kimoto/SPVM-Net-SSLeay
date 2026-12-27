@@ -26,7 +26,7 @@ Calls native L<X509_new|https://docs.openssl.org/master/man3/X509_new> function,
 
 Exceptions:
 
-If X509_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 check_issued
 
@@ -68,7 +68,7 @@ Calls native L<X509_get_pubkey|https://docs.openssl.org/master/man3/X509_get_pub
 
 Exceptions:
 
-If X509_get_ext failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_get_ext failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 pubkey_digest
 
@@ -86,7 +86,7 @@ The length of output buffer $md must be greater than or equal to EVP_MAX_MD_SIZE
 
 The reference of the length $len_ref must be defined. Otherwise an exception is thrown.
 
-If X509_pubkey_digest failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_pubkey_digest failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 pubkey_digest_return_string
 
@@ -102,7 +102,7 @@ Calls native L<X509_get_ext_by_NID|https://docs.openssl.org/master/man3/X509_get
 
 Exceptions:
 
-If X509_get_ext_by_NID failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_get_ext_by_NID failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 get_ext_count
 
@@ -118,7 +118,7 @@ Calls native L<X509_get_ext|https://docs.openssl.org/master/man3/X509_get_ext> f
 
 Exceptions:
 
-If X509_get_ext failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_get_ext failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 get_subjectAltNames
 
@@ -156,7 +156,7 @@ The length of output buffer $md must be greater than or equal to EVP_MAX_MD_SIZE
 
 The reference of the length $len_ref must be defined. Otherwise an exception is thrown.
 
-If X509_digest failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_digest failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 digest_return_string
 

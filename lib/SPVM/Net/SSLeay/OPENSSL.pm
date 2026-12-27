@@ -38,7 +38,7 @@ Calls native L<OPENSSL_init_crypto|https://docs.openssl.org/master/man3/OPENSSL_
 
 Exceptions:
 
-If OpenSSL_init_crypto failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If OpenSSL_init_crypto failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 init_ssl
 
@@ -48,7 +48,7 @@ Calls native L<OPENSSL_init_ssl|https://docs.openssl.org/master/man3/OPENSSL_ini
 
 Exceptions:
 
-If OpenSSL_init_ssl failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If OpenSSL_init_ssl failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 See Also
 

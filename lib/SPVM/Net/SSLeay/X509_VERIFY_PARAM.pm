@@ -26,7 +26,7 @@ Calls native L<X509_VERIFY_PARAM_new|https://docs.openssl.org/master/man3/X509_V
 
 Exceptions:
 
-If X509_VERIFY_PARAM_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_VERIFY_PARAM_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Instance Methods
 
@@ -44,7 +44,7 @@ Calls native L<X509_VERIFY_PARAM_set_flags|https://docs.openssl.org/master/man3/
 
 Exceptions:
 
-If X509_VERIFY_PARAM_set_flags failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_VERIFY_PARAM_set_flags failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 clear_flags
 
@@ -54,7 +54,7 @@ Calls native L<X509_VERIFY_PARAM_clear_flags|https://docs.openssl.org/master/man
 
 Exceptions:
 
-If X509_VERIFY_PARAM_clear_flags failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_VERIFY_PARAM_clear_flags failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 get_hostflags
 
@@ -82,7 +82,7 @@ The host name $name must be defined. Otherwise an exception is thrown.
 
 The length $namelen must be greater than or equal to the length of the host name $name. Otherwise an exception is thrown.
 
-If X509_VERIFY_PARAM_set1_host failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_VERIFY_PARAM_set1_host failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set1_ip_asc
 
@@ -94,7 +94,7 @@ Exceptions:
 
 The IP address $ipasc must be defined. Otherwise an exception is thrown.
 
-If X509_VERIFY_PARAM_set1_email failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_VERIFY_PARAM_set1_email failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set1_email
 
@@ -110,7 +110,7 @@ The email $email must be defined. Otherwise an exception is thrown.
 
 The length $emaillen must be greater than or equal to the length of the host name $name. Otherwise an exception is thrown.
 
-If X509_VERIFY_PARAM_set1_email failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_VERIFY_PARAM_set1_email failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 DESTROY
 

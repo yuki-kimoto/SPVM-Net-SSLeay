@@ -26,7 +26,7 @@ Calls native L<X509_STORE_new|https://docs.openssl.org/master/man3/X509_STORE_ne
 
 Exceptions:
 
-If X509_STORE_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_STORE_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Instance Methods
 
@@ -38,7 +38,7 @@ Calls native L<X509_STORE_set_flags|https://docs.openssl.org/master/man3/X509_ST
 
 Exceptions:
 
-If X509_STORE_set_flags failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_STORE_set_flags failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 add_cert
 
@@ -48,7 +48,7 @@ Calls native L<X509_STORE_add_cert|https://docs.openssl.org/master/man3/X509_STO
 
 Exceptions:
 
-If X509_STORE_add_cert failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_STORE_add_cert failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 add_crl
 
@@ -58,7 +58,7 @@ Calls native L<X509_STORE_add_crl|https://docs.openssl.org/master/man3/X509_STOR
 
 Exceptions:
 
-If X509_STORE_add_crl failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If X509_STORE_add_crl failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 DESTROY
 

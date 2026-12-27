@@ -26,7 +26,7 @@ Calls native L<ASN1_TIME_new|https://docs.openssl.org/master/man3/ASN1_TIME_new>
 
 Exceptions:
 
-If ASN1_TIME_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If ASN1_TIME_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head1 Instance Methods
 
@@ -38,7 +38,7 @@ Calls native L<ASN1_TIME_set|https://docs.openssl.org/master/man3/ASN1_TIME_set>
 
 Exceptions:
 
-If ASN1_TIME_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If ASN1_TIME_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 check
 
@@ -54,7 +54,7 @@ Calls native L<ASN1_TIME_print|https://docs.openssl.org/master/man3/ASN1_TIME_pr
 
 Exceptions:
 
-If ASN1_TIME_print failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If ASN1_TIME_print failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 to_tm
 
@@ -64,7 +64,7 @@ Calls native L<ASN1_TIME_to_tm|https://docs.openssl.org/master/man3/ASN1_TIME_to
 
 Exceptions:
 
-If ASN1_TIME_to_tm failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If ASN1_TIME_to_tm failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 to_generalizedtime
 
@@ -74,7 +74,7 @@ Calls native L<ASN1_TIME_to_generalizedtime|https://docs.openssl.org/master/man3
 
 Exceptions:
 
-If ASN1_TIME_to_generalizedtime failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If ASN1_TIME_to_generalizedtime failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 DESTROY
 

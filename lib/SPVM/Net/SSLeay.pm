@@ -210,7 +210,7 @@ And returns the new L<Net::SSLeay|SPVM::Net::SSLeay> object.
 
 Exceptions:
 
-If SSL_new failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_new failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 alert_desc_string_long
 
@@ -234,7 +234,7 @@ Exceptions:
 
 The file $file must be defined. Otherwise an exception is thrown.
 
-If SSL_load_client_CA_file failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_load_client_CA_file failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 select_next_proto
 
@@ -306,7 +306,7 @@ Exceptions:
 
 The host name $name must be defined. Otherwise an exception is thrown.
 
-If SSL_set_tlsext_host_name failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_set_tlsext_host_name failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 get_servername
 
@@ -344,7 +344,7 @@ Exceptions:
 
 The SSL_CTX object $ssl_ctx must be defined. Otherwise an exception is thrown.
 
-If SSL_set_SSL_CTX failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_set_SSL_CTX failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 set_fd
 
@@ -354,7 +354,7 @@ Calls native L<SSL_set_fd|https://docs.openssl.org/master/man3/SSL_set_fd> funct
 
 Exceptions:
 
-If SSL_set_fd failed, an exception is thrown with C<eval_error_id> set to the basic type ID of L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> class.
+If SSL_set_fd failed, L<Net::SSLeay::Error|SPVM::Net::SSLeay::Error> exception is thrown.
 
 =head2 connect
 
@@ -368,7 +368,7 @@ Returns the return value of the native L<SSL_connect|https://docs.openssl.org/ma
 
 Exceptions:
 
-If SSL_connect fails, an exception is thrown with C<eval_error_id> set to:
+If SSL_connect fails, the following exception is thrown:
 
 =over 2
 
@@ -392,7 +392,7 @@ Returns the return value of the native L<SSL_accept|https://docs.openssl.org/mas
 
 Exceptions:
 
-If SSL_accept fails, an exception is thrown with C<eval_error_id> set to:
+If SSL_accept fails, the following exception is thrown:
 
 =over 2
 
@@ -424,7 +424,7 @@ The offset $offset must be greater than or equal to 0.
 
 The sum of $offset and $num must be less than or equal to the length of the buffer $buf.
 
-If SSL_read fails, an exception is thrown with C<eval_error_id> set to:
+If SSL_read fails, the following exception is thrown:
 
 =over 2
 
@@ -456,7 +456,7 @@ The offset $offset must be greater than or equal to 0.
 
 The sum of $offset and $num must be less than or equal to the length of the buffer $buf.
 
-If SSL_write fails, an exception is thrown with C<eval_error_id> set to:
+If SSL_write fails, the following exception is thrown:
 
 =over 2
 
@@ -482,7 +482,7 @@ Returns the return value of the native L<SSL_shutdown|https://docs.openssl.org/m
 
 Exceptions:
 
-If SSL_shutdown fails, an exception is thrown with C<eval_error_id> set to:
+If SSL_shutdown fails, the following exception is thrown:
 
 =over 2
 
