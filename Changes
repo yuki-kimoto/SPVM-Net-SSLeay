@@ -1,5 +1,12 @@
 Version history for SPVM::Net::SSLeay
 
+0.048 2026-12-27
+  [Test Changes]
+    * Remove socket tests.
+  
+  [Internal Changes]
+    * Use $@ isa instead of eval_error_id.
+  
 0.047 2026-10-07
   [Test Improvement]
     - Remove Test::SPVM::Sys::Socket::XXX classes from tests.
