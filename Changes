@@ -1,5 +1,10 @@
 Version history for SPVM::Net::SSLeay
 
+0.049 2027-01-02
+  [Requirement Changes]
+    - Require SPVM 0.990217.
+  [Internal Changes]
+    - Catch up with latest SPVM.
 0.048 2026-12-27
   [Test Changes]
     * Remove socket tests.

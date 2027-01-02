@@ -41,7 +41,7 @@ class TestCase::Net::SSLeay::Online {
         $verify_ok = 0;
       }
       
-      unless ($x509_store_ctx is_type Net::SSLeay::X509_STORE_CTX) {
+      unless ($x509_store_ctx is Net::SSLeay::X509_STORE_CTX) {
         $verify_ok = 0;
       }
       
@@ -59,7 +59,7 @@ class TestCase::Net::SSLeay::Online {
       
       my $current_cert = $x509_store_ctx->get_current_cert;
       
-      unless ($current_cert is_type Net::SSLeay::X509) {
+      unless ($current_cert is Net::SSLeay::X509) {
         $verify_ok = 0;
       }
       

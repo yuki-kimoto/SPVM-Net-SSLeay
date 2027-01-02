@@ -50,7 +50,7 @@ class TestCase::Net::SSLeay {
     
     my $asn1_object = Net::SSLeay::ASN1_ENUMERATED->new;
     
-    unless ($asn1_object is_type Net::SSLeay::ASN1_ENUMERATED) {
+    unless ($asn1_object is Net::SSLeay::ASN1_ENUMERATED) {
       return 0;
     }
     
@@ -67,7 +67,7 @@ class TestCase::Net::SSLeay {
     
     my $asn1_object = Net::SSLeay::ASN1_INTEGER->new;
     
-    unless ($asn1_object is_type Net::SSLeay::ASN1_INTEGER) {
+    unless ($asn1_object is Net::SSLeay::ASN1_INTEGER) {
       return 0;
     }
     
@@ -84,7 +84,7 @@ class TestCase::Net::SSLeay {
     
     my $asn1_object = Net::SSLeay::ASN1_OBJECT->new;
     
-    unless ($asn1_object is_type Net::SSLeay::ASN1_OBJECT) {
+    unless ($asn1_object is Net::SSLeay::ASN1_OBJECT) {
       return 0;
     }
     
@@ -95,7 +95,7 @@ class TestCase::Net::SSLeay {
     
     my $asn1_object = Net::SSLeay::ASN1_STRING->new;
     
-    unless ($asn1_object is_type Net::SSLeay::ASN1_STRING) {
+    unless ($asn1_object is Net::SSLeay::ASN1_STRING) {
       return 0;
     }
     
@@ -116,7 +116,7 @@ class TestCase::Net::SSLeay {
     
     my $asn1_object = Net::SSLeay::ASN1_OCTET_STRING->new;
     
-    unless ($asn1_object is_type Net::SSLeay::ASN1_OCTET_STRING) {
+    unless ($asn1_object is Net::SSLeay::ASN1_OCTET_STRING) {
       return 0;
     }
     
@@ -137,7 +137,7 @@ class TestCase::Net::SSLeay {
     
     my $asn1_object = Net::SSLeay::ASN1_TIME->new;
     
-    unless ($asn1_object is_type Net::SSLeay::ASN1_TIME) {
+    unless ($asn1_object is Net::SSLeay::ASN1_TIME) {
       return 0;
     }
     
@@ -194,7 +194,7 @@ class TestCase::Net::SSLeay {
     
     my $asn1_object = Net::SSLeay::ASN1_GENERALIZEDTIME->new;
     
-    unless ($asn1_object is_type Net::SSLeay::ASN1_GENERALIZEDTIME) {
+    unless ($asn1_object is Net::SSLeay::ASN1_GENERALIZEDTIME) {
       return 0;
     }
     
@@ -250,7 +250,7 @@ class TestCase::Net::SSLeay {
     
     {
       my $ssl_method = Net::SSLeay::SSL_METHOD->TLS_method;
-      unless ($ssl_method is_type Net::SSLeay::SSL_METHOD) {
+      unless ($ssl_method is Net::SSLeay::SSL_METHOD) {
         return 0;
       }
       
@@ -259,7 +259,7 @@ class TestCase::Net::SSLeay {
     
     {
       my $ssl_method = Net::SSLeay::SSL_METHOD->TLS_client_method;
-      unless ($ssl_method is_type Net::SSLeay::SSL_METHOD) {
+      unless ($ssl_method is Net::SSLeay::SSL_METHOD) {
         return 0;
       }
       
@@ -268,7 +268,7 @@ class TestCase::Net::SSLeay {
     
     {
       my $ssl_method = Net::SSLeay::SSL_METHOD->TLS_server_method;
-      unless ($ssl_method is_type Net::SSLeay::SSL_METHOD) {
+      unless ($ssl_method is Net::SSLeay::SSL_METHOD) {
         return 0;
       }
       
@@ -283,7 +283,7 @@ class TestCase::Net::SSLeay {
     {
       my $bio = Net::SSLeay::BIO->new;
       
-      unless ($bio is_type Net::SSLeay::BIO) {
+      unless ($bio is Net::SSLeay::BIO) {
         return 0;
       }
       
@@ -304,7 +304,7 @@ class TestCase::Net::SSLeay {
     {
       my $bio = Net::SSLeay::BIO->new;
       
-      unless ($bio is_type Net::SSLeay::BIO) {
+      unless ($bio is Net::SSLeay::BIO) {
         return 0;
       }
       
@@ -325,7 +325,7 @@ class TestCase::Net::SSLeay {
     {
       my $bio = Net::SSLeay::BIO->new_file("$FILE_DIR/simple-cert.cert.pem", "r");
       
-      unless ($bio is_type Net::SSLeay::BIO) {
+      unless ($bio is Net::SSLeay::BIO) {
         return 0;
       }
       
@@ -350,7 +350,7 @@ class TestCase::Net::SSLeay {
       
       my $x509 = Net::SSLeay::PEM->read_bio_X509($bio);
       
-      unless ($x509 is_type Net::SSLeay::X509) {
+      unless ($x509 is Net::SSLeay::X509) {
         return 0;
       }
       
@@ -373,7 +373,7 @@ class TestCase::Net::SSLeay {
           }
         }
         
-        unless ($x509 is_type Net::SSLeay::X509) {
+        unless ($x509 is Net::SSLeay::X509) {
           return 0;
         }
       }
@@ -384,7 +384,7 @@ class TestCase::Net::SSLeay {
       
       my $x509_crl = Net::SSLeay::PEM->read_bio_X509_CRL($bio);
       
-      unless ($x509_crl is_type Net::SSLeay::X509_CRL) {
+      unless ($x509_crl is Net::SSLeay::X509_CRL) {
         return 0;
       }
       
@@ -407,7 +407,7 @@ class TestCase::Net::SSLeay {
           }
         }
         
-        unless ($x509_crl is_type Net::SSLeay::X509_CRL) {
+        unless ($x509_crl is Net::SSLeay::X509_CRL) {
           return 0;
         }
       }
@@ -418,7 +418,7 @@ class TestCase::Net::SSLeay {
       
       my $evp_pkey = Net::SSLeay::PEM->read_bio_PrivateKey($bio);
       
-      unless ($evp_pkey is_type Net::SSLeay::EVP_PKEY) {
+      unless ($evp_pkey is Net::SSLeay::EVP_PKEY) {
         return 0;
       }
       
@@ -432,7 +432,7 @@ class TestCase::Net::SSLeay {
     {
       my $md = Net::SSLeay::EVP->sha1;
       
-      unless ($md is_type Net::SSLeay::EVP_MD) {
+      unless ($md is Net::SSLeay::EVP_MD) {
         return 0;
       }
     }
@@ -440,7 +440,7 @@ class TestCase::Net::SSLeay {
     {
       my $md = Net::SSLeay::EVP->sha256;
       
-      unless ($md is_type Net::SSLeay::EVP_MD) {
+      unless ($md is Net::SSLeay::EVP_MD) {
         return 0;
       }
     }
@@ -448,7 +448,7 @@ class TestCase::Net::SSLeay {
     {
       my $md = Net::SSLeay::EVP->sha512;
       
-      unless ($md is_type Net::SSLeay::EVP_MD) {
+      unless ($md is Net::SSLeay::EVP_MD) {
         return 0;
       }
     }
@@ -456,7 +456,7 @@ class TestCase::Net::SSLeay {
     {
       my $md = Net::SSLeay::EVP->get_digestbyname("sha512");
       
-      unless ($md is_type Net::SSLeay::EVP_MD) {
+      unless ($md is Net::SSLeay::EVP_MD) {
         return 0;
       }
     }
@@ -469,7 +469,7 @@ class TestCase::Net::SSLeay {
     {
       my $init_setting = Net::SSLeay::OPENSSL_INIT->new;
       
-      unless ($init_setting is_type Net::SSLeay::OPENSSL_INIT_SETTINGS) {
+      unless ($init_setting is Net::SSLeay::OPENSSL_INIT_SETTINGS) {
         return 0;
       }
       
@@ -530,7 +530,7 @@ class TestCase::Net::SSLeay {
     {
       my $pkcs12 = Net::SSLeay::PKCS12->new;
       
-      unless ($pkcs12 is_type Net::SSLeay::PKCS12) {
+      unless ($pkcs12 is Net::SSLeay::PKCS12) {
         return 0;
       }
     }
@@ -540,7 +540,7 @@ class TestCase::Net::SSLeay {
       
       my $pkcs12 = Net::SSLeay::DER->d2i_PKCS12_bio($bio);
       
-      unless ($pkcs12 is_type Net::SSLeay::PKCS12) {
+      unless ($pkcs12 is Net::SSLeay::PKCS12) {
         return 0;
       }
       
@@ -566,7 +566,7 @@ class TestCase::Net::SSLeay {
       
       my $pkcs12 = Net::SSLeay::DER->d2i_PKCS12_bio($bio);
       
-      unless ($pkcs12 is_type Net::SSLeay::PKCS12) {
+      unless ($pkcs12 is Net::SSLeay::PKCS12) {
         return 0;
       }
       
@@ -595,7 +595,7 @@ class TestCase::Net::SSLeay {
       
       my $pkcs12 = Net::SSLeay::DER->d2i_PKCS12_bio($bio);
       
-      unless ($pkcs12 is_type Net::SSLeay::PKCS12) {
+      unless ($pkcs12 is Net::SSLeay::PKCS12) {
         return 0;
       }
       
@@ -627,7 +627,7 @@ class TestCase::Net::SSLeay {
     {
       my $param = Net::SSLeay::X509_VERIFY_PARAM->new;
       
-      unless ($param is_type Net::SSLeay::X509_VERIFY_PARAM) {
+      unless ($param is Net::SSLeay::X509_VERIFY_PARAM) {
         return 0;
       }
       
@@ -677,7 +677,7 @@ class TestCase::Net::SSLeay {
     {
       my $x509_name_entry = Net::SSLeay::X509_NAME_ENTRY->new;
       
-      unless ($x509_name_entry is_type Net::SSLeay::X509_NAME_ENTRY) {
+      unless ($x509_name_entry is Net::SSLeay::X509_NAME_ENTRY) {
         return 0;
       }
     }
@@ -685,7 +685,7 @@ class TestCase::Net::SSLeay {
     {
       my $x509_name = Net::SSLeay::X509_NAME->new;
       
-      unless ($x509_name is_type Net::SSLeay::X509_NAME) {
+      unless ($x509_name is Net::SSLeay::X509_NAME) {
         return 0;
       }
       
@@ -704,7 +704,7 @@ class TestCase::Net::SSLeay {
       {
         my $x509_name_etnry = $x509_name->get_entry(0);
         
-        unless ($x509_name_etnry is_type Net::SSLeay::X509_NAME_ENTRY) {
+        unless ($x509_name_etnry is Net::SSLeay::X509_NAME_ENTRY) {
           return 0;
         }
         
@@ -720,7 +720,7 @@ class TestCase::Net::SSLeay {
       {
         my $x509_name_etnry = $x509_name->delete_entry(1);
         
-        unless ($x509_name_etnry is_type Net::SSLeay::X509_NAME_ENTRY) {
+        unless ($x509_name_etnry is Net::SSLeay::X509_NAME_ENTRY) {
           return 0;
         }
         
@@ -748,7 +748,7 @@ class TestCase::Net::SSLeay {
       
       my $x509_crl = Net::SSLeay::PEM->read_bio_X509_CRL($bio);
       
-      unless ($x509_crl is_type Net::SSLeay::X509_CRL) {
+      unless ($x509_crl is Net::SSLeay::X509_CRL) {
         return 0;
       }
       
@@ -794,7 +794,7 @@ class TestCase::Net::SSLeay {
     {
       my $x509_ext = Net::SSLeay::X509_EXTENSION->new;
       
-      unless ($x509_ext is_type Net::SSLeay::X509_EXTENSION) {
+      unless ($x509_ext is Net::SSLeay::X509_EXTENSION) {
         return 0;
       }
       
@@ -829,7 +829,7 @@ class TestCase::Net::SSLeay {
     {
       my $x509 = Net::SSLeay::X509->new;
       
-      unless ($x509 is_type Net::SSLeay::X509) {
+      unless ($x509 is Net::SSLeay::X509) {
         return 0;
       }
     }
@@ -839,7 +839,7 @@ class TestCase::Net::SSLeay {
       
       my $x509 = Net::SSLeay::PEM->read_bio_X509($bio);
       
-      unless ($x509 is_type Net::SSLeay::X509) {
+      unless ($x509 is Net::SSLeay::X509) {
         return 0;
       }
       
@@ -850,7 +850,7 @@ class TestCase::Net::SSLeay {
       }
       my $issuer_name = $x509->get_issuer_name;
       
-      unless ($issuer_name is_type Net::SSLeay::X509_NAME) {
+      unless ($issuer_name is Net::SSLeay::X509_NAME) {
         return 0;
       }
       
@@ -860,7 +860,7 @@ class TestCase::Net::SSLeay {
       
       my $subject_name = $x509->get_subject_name;
       
-      unless ($subject_name is_type Net::SSLeay::X509_NAME) {
+      unless ($subject_name is Net::SSLeay::X509_NAME) {
         return 0;
       }
       
@@ -922,13 +922,13 @@ class TestCase::Net::SSLeay {
       
       my $x509 = Net::SSLeay::PEM->read_bio_X509($bio);
       
-      unless ($x509 is_type Net::SSLeay::X509) {
+      unless ($x509 is Net::SSLeay::X509) {
         return 0;
       }
       
       my $subjectAltNames = $x509->get_subjectAltNames;
       
-      unless ($subjectAltNames is_type Net::SSLeay::GENERAL_NAME[]) {
+      unless ($subjectAltNames is Net::SSLeay::GENERAL_NAME[]) {
         return 0;
       }
 
@@ -1017,7 +1017,7 @@ class TestCase::Net::SSLeay {
       my $ext_loc = $x509->get_ext_by_NID(SSL->NID_ext_key_usage);
       my $ext = $x509->get_ext($ext_loc);
       
-      unless ($ext is_type Net::SSLeay::X509_EXTENSION) {
+      unless ($ext is Net::SSLeay::X509_EXTENSION) {
         return 0;
       }
       
@@ -1036,7 +1036,7 @@ class TestCase::Net::SSLeay {
     {
       my $x509_store = Net::SSLeay::X509_STORE->new;
       
-      unless ($x509_store is_type Net::SSLeay::X509_STORE) {
+      unless ($x509_store is Net::SSLeay::X509_STORE) {
         return 0;
       }
       
@@ -1047,7 +1047,7 @@ class TestCase::Net::SSLeay {
         
         my $x509 = Net::SSLeay::PEM->read_bio_X509($bio);
         
-        unless ($x509 is_type Net::SSLeay::X509) {
+        unless ($x509 is Net::SSLeay::X509) {
           return 0;
         }
         
@@ -1059,7 +1059,7 @@ class TestCase::Net::SSLeay {
         
         my $x509_crl = Net::SSLeay::PEM->read_bio_X509_CRL($bio);
         
-        unless ($x509_crl is_type Net::SSLeay::X509_CRL) {
+        unless ($x509_crl is Net::SSLeay::X509_CRL) {
           return 0;
         }
         

@@ -25,7 +25,7 @@ class TestCase::Net::SSLeay::SSL_CTX {
       
       my $ssl_ctx = Net::SSLeay::SSL_CTX->new($ssl_method);
       
-      unless ($ssl_ctx is_type Net::SSLeay::SSL_CTX) {
+      unless ($ssl_ctx is Net::SSLeay::SSL_CTX) {
         return 0;
       }
       
@@ -41,7 +41,7 @@ class TestCase::Net::SSLeay::SSL_CTX {
       
       my $ssl_ctx = Net::SSLeay::SSL_CTX->new($ssl_method);
       
-      unless ($ssl_ctx is_type Net::SSLeay::SSL_CTX) {
+      unless ($ssl_ctx is Net::SSLeay::SSL_CTX) {
         return 0;
       }
       
@@ -55,7 +55,7 @@ class TestCase::Net::SSLeay::SSL_CTX {
       
       my $ssl_ctx = Net::SSLeay::SSL_CTX->new($ssl_method);
       
-      unless ($ssl_ctx is_type Net::SSLeay::SSL_CTX) {
+      unless ($ssl_ctx is Net::SSLeay::SSL_CTX) {
         return 0;
       }
       
@@ -69,7 +69,7 @@ class TestCase::Net::SSLeay::SSL_CTX {
       
       my $ssl_ctx = Net::SSLeay::SSL_CTX->new($ssl_method);
       
-      unless ($ssl_ctx is_type Net::SSLeay::SSL_CTX) {
+      unless ($ssl_ctx is Net::SSLeay::SSL_CTX) {
         return 0;
       }
       
@@ -87,7 +87,7 @@ class TestCase::Net::SSLeay::SSL_CTX {
       
       my $ssl_ctx = Net::SSLeay::SSL_CTX->new($ssl_method);
       
-      unless ($ssl_ctx is_type Net::SSLeay::SSL_CTX) {
+      unless ($ssl_ctx is Net::SSLeay::SSL_CTX) {
         return 0;
       }
       
@@ -125,7 +125,7 @@ class TestCase::Net::SSLeay::SSL_CTX {
       
       my $veryfy_param = $ssl_ctx->get0_param;
       
-      unless ($veryfy_param is_type Net::SSLeay::X509_VERIFY_PARAM) {
+      unless ($veryfy_param is Net::SSLeay::X509_VERIFY_PARAM) {
         return 0;
       }
       
@@ -266,7 +266,7 @@ class TestCase::Net::SSLeay::SSL_CTX {
         
         my $cert_store = $ssl_ctx->get_cert_store;
         
-        unless ($cert_store is_type Net::SSLeay::X509_STORE) {
+        unless ($cert_store is Net::SSLeay::X509_STORE) {
           return 0;
         }
       }
@@ -418,7 +418,7 @@ class TestCase::Net::SSLeay::SSL_CTX {
       
       my $ssl_ctx = Net::SSLeay::SSL_CTX->new($ssl_method);
       
-      unless ($ssl_ctx is_type Net::SSLeay::SSL_CTX) {
+      unless ($ssl_ctx is Net::SSLeay::SSL_CTX) {
         return 0;
       }
     }
@@ -428,7 +428,7 @@ class TestCase::Net::SSLeay::SSL_CTX {
       
       my $ssl_ctx = Net::SSLeay::SSL_CTX->new($ssl_method);
       
-      unless ($ssl_ctx is_type Net::SSLeay::SSL_CTX) {
+      unless ($ssl_ctx is Net::SSLeay::SSL_CTX) {
         return 0;
       }
     }
@@ -438,7 +438,7 @@ class TestCase::Net::SSLeay::SSL_CTX {
       
       my $ssl_ctx = Net::SSLeay::SSL_CTX->new($ssl_method);
       
-      unless ($ssl_ctx is_type Net::SSLeay::SSL_CTX) {
+      unless ($ssl_ctx is Net::SSLeay::SSL_CTX) {
         return 0;
       }
     }
